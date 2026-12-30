@@ -11,26 +11,26 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* MASt in Applied Mathematics, University of Cambridge, Oct 2026 - Jun 2027 (Expected)
+* BSc in Mathematics, Imperial College London, Oct 2023 - Jun 2026
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* Aug - Sep 2026: Summer Research
+  * Imperial College London
+  * Project Title: Optimal Control in Stochastic Reaction Networks
+  * Supervisor: Dr. Philipp Thomas
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* Jul - Aug 2026: Summer Research
+  * Pembroke College, University of Cambridge
+  * Project Title: The Asymptotic Probability of Tipping a Close Election under Quantified Uncertainty
+  * Supervisor: Dr. Frederik Klausen
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+* Jun - Aug 2025: Exchange Student
+  * Institute of Science Tokyo
+  * Project Title: Broadcast Gossip Algorithms
+  * Supervisor: Prof. Naoto Miyoshi
+  * Co-Supervisor: Keigo Misawa
   
 Skills
 ======
