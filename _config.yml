@@ -26,11 +26,11 @@ author:
   avatar           : "profile.png"
   name             : "Xiaole (John) Zou"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "Masters student"
+  location         : "Cambridge"
+  employer         : "University of Cambridge"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : # email
 
   # Academic websites
   academia         : # URL
