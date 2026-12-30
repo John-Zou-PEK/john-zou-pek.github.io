@@ -31,15 +31,26 @@ Work experience
   * Project Title: Broadcast Gossip Algorithms
   * Supervisor: Prof. Naoto Miyoshi
   * Co-Supervisor: Keigo Misawa
+
+Personal experience
+======
+* Jul 2024 - Present: Blog Writer
+  * Maths Made Simple
+  * Currently only available on WeChat
+
+* Sep 2025 - Present: Teaching Advisor
+  * Bethel
+  * Advises the design of teaching tools
   
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Programming
+  * Python (Advanced)
+  * R (Beginner)
+  * Julia (Beginner)
+* Languages
+  * English (Fluent)
+  * Chinese (Native)
 
 Publications
 ======
