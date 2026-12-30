@@ -70,6 +70,7 @@ Teaching
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
-Service and leadership
+Prizes
 ======
-* Currently signed in to 43 different slack teams
+* Oct 2026 - Ken Allen Prize (Merit in Mathematical Examinations)
+* Oct 2025 - Audience Choice Winner (UROP 3 Minute Competition)
