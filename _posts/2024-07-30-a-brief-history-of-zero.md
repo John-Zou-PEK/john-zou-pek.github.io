@@ -6,6 +6,8 @@ tags:
   - mathematical history
 ---
 
+![]()
+
 0 seems fundamental to any number system. However, the use of 0 is more recent than you might expect. Surprisingly, many ancient societies lived without needing 0 for a long time. From the evidence we do have, they had no trouble living without it either. The Babylonians, for example, recorded numbers without even a placeholder, meaning 2023 and 223 were both recorded as the latter. So, when did 0 come about, and how did it become so important to modern-day science?
 
 0 As A Place Holder
